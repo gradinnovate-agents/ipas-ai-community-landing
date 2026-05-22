@@ -73,6 +73,7 @@ signupForm?.addEventListener("submit", async (event) => {
 
   const values = new FormData(signupForm);
   const config = [action, entryName, entryEmail, entryScope, entryBackground, entryCredit];
+  const successMessage = signupForm.querySelector("[data-form-success]");
 
   if (config.some((value) => !value || value.includes("REPLACE_"))) {
     showToast("登記表尚未設定，請先完成表單連線。");
@@ -97,7 +98,11 @@ signupForm?.addEventListener("submit", async (event) => {
       body: googleFormData,
     });
     signupForm.reset();
-    showToast("已送出登記。請留意後續 email 通知。");
+    if (successMessage) {
+      successMessage.hidden = false;
+      successMessage.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+    showToast("已送出登記。下方已顯示後續指引。");
   } catch {
     showToast("送出失敗，請稍後再試。");
   } finally {

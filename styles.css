@@ -841,6 +841,25 @@ h3 {
   line-height: 1.5;
 }
 
+.form-success {
+  border: 1px solid rgba(21, 128, 61, 0.3);
+  border-radius: 8px;
+  background: #f0fdf4;
+  color: #14532d;
+  padding: 16px;
+}
+
+.form-success strong {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 900;
+}
+
+.form-success p {
+  margin: 0 0 10px;
+  color: #166534;
+}
+
 .check-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
