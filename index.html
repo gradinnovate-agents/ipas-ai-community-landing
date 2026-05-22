@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="iPAS AI 備考線上教材。先閱讀整理好的教材，LINE Bot 開放後可接收更新與考前提醒。"
+    />
+    <title>iPAS AI 備考線上教材</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="assets/logo-mark-chatgpt.png" type="image/png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="iPAS AI 共學首頁">
+          <img class="wordmark-logo" src="assets/logo-wordmark-chatgpt.png" alt="iPAS AI 共學" />
+        </a>
+        <nav class="desktop-nav" aria-label="主要導覽">
+          <a href="#workflow">使用方式</a>
+          <a href="#materials">教材預覽</a>
+          <a href="#line-demo">LINE Bot</a>
+          <a href="#review">校閱機制</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <a class="button button-brand" href="#materials">
+            <span aria-hidden="true">↗</span>
+            查看教材
+          </a>
+          <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="sr-only">開啟選單</span>
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-menu" aria-label="手機導覽" hidden>
+        <a href="#workflow">使用方式</a>
+        <a href="#materials">教材預覽</a>
+        <a href="#line-demo">LINE Bot</a>
+        <a href="#review">校閱機制</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="top" aria-labelledby="hero-title">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">給正在準備 iPAS AI、但不想被資料淹沒的人</p>
+            <h1 id="hero-title">考前少走彎路，直接讀整理好的 iPAS AI 教材</h1>
+            <p class="hero-lead">
+              先從已整理好的線上教材開始讀，快速掌握重點、題型與解析。LINE Bot 開放後，
+              你可以用聊天方式找教材，並接收新章節與考前提醒。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-brand button-large" href="#materials">
+                <span aria-hidden="true">↗</span>
+                查看教材預覽
+              </a>
+              <a class="button button-secondary button-large" href="#line-demo">了解 LINE 更新提醒</a>
+            </div>
+            <p class="launch-note"><span>LINE Bot 即將開放</span> 開放後可用 LINE 找教材、收更新與考前提醒。</p>
+          </div>
+
+          <figure class="hero-preview launch-illustration" aria-label="線上教材與 LINE 更新提醒">
+            <img src="assets/hero-study-materials.png" alt="考生閱讀線上教材並接收 LINE 更新提醒的插圖" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="benefits" aria-labelledby="benefits-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">給考生的好處</p>
+            <h2 id="benefits-title">少找、少猜、少重讀，把力氣花在會考的內容上。</h2>
+          </div>
+          <div class="benefit-grid">
+            <article>
+              <h3>不用在零散資料裡迷路</h3>
+              <p>不知道從哪個章節開始時，先看整理好的教材；LINE Bot 開放後也能直接找到對應內容。</p>
+            </article>
+            <article>
+              <h3>先抓住考前最該讀的重點</h3>
+              <p>教材以重點整理、常見題型與解析為主，幫你快速進入複習狀態。</p>
+            </article>
+            <article>
+              <h3>不把未確認內容當成答案</h3>
+              <p>每份教材會標示校閱狀態，讓你知道內容是否已有人協助檢查。</p>
+            </article>
+            <article>
+              <h3>有新內容時不用自己巡網站</h3>
+              <p>先閱讀線上教材；LINE Bot 開放後，教材修正、新章節或考前提醒會主動通知。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="why" aria-labelledby="why-title">
+        <div class="section-inner split-section">
+          <div>
+            <p class="eyebrow">怎麼開始</p>
+            <h2 id="why-title">打開教材，就能開始複習。</h2>
+          </div>
+          <div class="reason-grid">
+            <article>
+              <h3>直接線上閱讀</h3>
+              <p>不用加入社群，也不用等待 LINE Bot；開啟教材就能從重點章節開始讀。</p>
+            </article>
+            <article>
+              <h3>讀之前先看校閱標示</h3>
+              <p>每份教材會標示整理與校閱情況，讓你更容易判斷閱讀順序。</p>
+            </article>
+            <article>
+              <h3>用 LINE 追蹤新內容</h3>
+              <p>LINE Bot 開放後，考生可以用 LINE 找教材、收到更新提醒；讀書會或班級也能一起追蹤進度。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">考生怎麼用</p>
+            <h2 id="workflow-title">先讀線上教材；LINE Bot 開放後再用來找內容與收提醒。</h2>
+          </div>
+          <ol class="workflow-list">
+            <li>
+              <span>1</span>
+              <div>
+                <h3>先查看線上教材</h3>
+                <p>已開放的教材可以直接閱讀，先從整理好的章節開始複習。</p>
+              </div>
+            </li>
+            <li>
+              <span>2</span>
+              <div>
+                <h3>看清楚校閱狀態</h3>
+                <p>每份教材會說明是否已有人協助校閱，讀起來更有判斷依據。</p>
+              </div>
+            </li>
+            <li>
+              <span>3</span>
+              <div>
+                <h3>需要時回查來源</h3>
+                <p>重要觀念仍搭配官方公告與可信資料確認，避免把未校閱內容當成唯一答案。</p>
+              </div>
+            </li>
+            <li>
+              <span>4</span>
+              <div>
+                <h3>用 LINE 追蹤更新</h3>
+                <p>LINE Bot 開放後，可接收教材修正、新章節上線或考前提醒。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="materials" aria-labelledby="materials-title">
+        <div class="section-inner">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">教材範例</p>
+              <h2 id="materials-title">先看已整理與即將開放的備考內容</h2>
+            </div>
+            <a class="text-link" href="#line-demo">了解 LINE 更新提醒 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="material-grid">
+            <article class="material-card">
+              <div class="card-topline">
+                <span class="badge badge-review">開放校閱</span>
+                <span>2026-05-21</span>
+              </div>
+              <h3>iPAS AI 備考教材 Week 01</h3>
+              <p>第一份已整理好的線上教材，可先體驗重點整理、題型解析與校閱標示。</p>
+              <div class="chip-row" aria-label="教材格式">
+                <span>線上閱讀</span>
+                <span>投影片</span>
+                <span>講義</span>
+              </div>
+              <dl class="meta-list">
+                <div><dt>教材進度</dt><dd>已有教材，開放校閱中</dd></div>
+                <div><dt>適合對象</dt><dd>準備 iPAS AI 的考生</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="button button-brand" href="https://pages.projectai.tw/tasks/course-creator-week01-20260521T143830Z/viewer.html">開啟教材</a>
+                <a class="button button-ghost" href="#faq">閱讀注意事項</a>
+              </div>
+            </article>
+            <article class="material-card">
+              <div class="card-topline">
+                <span class="badge badge-draft">整理中</span>
+                <span>即將開放</span>
+              </div>
+              <h3>L12 生成式 AI 應用與規劃</h3>
+              <p>整理生成式 AI 常見應用、使用限制、風險觀念和情境判斷。</p>
+              <div class="chip-row" aria-label="教材格式">
+                <span>重點整理</span>
+                <span>範例題</span>
+                <span>補充資料</span>
+              </div>
+              <dl class="meta-list">
+                <div><dt>教材進度</dt><dd>整理中，可追蹤更新</dd></div>
+                <div><dt>適合對象</dt><dd>想補生成式 AI 的考生</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="button button-brand" href="#line-demo">了解更新提醒</a>
+                <a class="button button-ghost" href="#materials">查看其他教材</a>
+              </div>
+            </article>
+            <article class="material-card">
+              <div class="card-topline">
+                <span class="badge badge-published">已完成校閱</span>
+                <span>範例</span>
+              </div>
+              <h3>題目解析共筆</h3>
+              <p>把題目為什麼選這個答案、其他選項錯在哪裡，用更容易理解的方式寫清楚。</p>
+              <div class="chip-row" aria-label="教材格式">
+                <span>解析</span>
+                <span>錯誤選項</span>
+                <span>備考提醒</span>
+              </div>
+              <dl class="meta-list">
+                <div><dt>適合對象</dt><dd>想練題的人</dd></div>
+                <div><dt>參與方式</dt><dd>補充解析或提出疑問</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="button button-brand" href="#faq">閱讀注意事項</a>
+                <a class="button button-ghost" href="#faq">閱讀 FAQ</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="line-demo" aria-labelledby="line-title">
+        <div class="section-inner line-demo">
+          <div>
+            <p class="eyebrow">LINE Bot</p>
+            <h2 id="line-title">用 LINE 接收教材更新與考前提醒。</h2>
+            <p class="section-lead">
+              先閱讀線上教材。LINE Bot 開放後，你可以用聊天方式找到教材，並在新章節或修正版上線時收到通知。
+            </p>
+          </div>
+          <div class="phone-demo" aria-label="LINE Bot 使用範例">
+            <div class="phone-top">iPAS AI 共學 · 即將開放</div>
+            <p class="bubble bubble-user">我想讀 iPAS AI 初級 L11，有沒有適合新手的整理？</p>
+            <p class="bubble bubble-bot">開放後可以帶你到人工智慧基礎整理，也能追蹤校閱狀態。</p>
+            <p class="bubble bubble-user bubble-short">想追蹤更新</p>
+            <p class="bubble bubble-bot">LINE Bot 開放後，教材更新或完成人工校閱時會通知你。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="review" aria-labelledby="review-title">
+        <div class="section-inner">
+          <div class="review-layout">
+            <div>
+              <p class="eyebrow">校閱機制</p>
+              <h2 id="review-title">教材不是只靠 AI 產生，會用校閱狀態標示可信度。</h2>
+              <p class="section-lead">
+                每份教材都會標示整理、校閱與更新狀態。你可以先把教材當作複習起點，重要觀念再搭配官方公告與可信來源確認。
+              </p>
+              <a class="button button-secondary button-large" href="reviewer.html">
+                <span aria-hidden="true">↗</span>
+                想協助校閱？
+              </a>
+            </div>
+            <figure class="review-visual" aria-label="Reviewer email 校閱邀請插圖">
+              <img src="assets/reviewer-email-invite.png" alt="Reviewer 收到 email 校閱邀請並檢查教材的插圖" />
+            </figure>
+          </div>
+          <div class="review-grid">
+              <article>
+                <h3>看得到狀態</h3>
+                <p>教材會區分整理中、開放校閱、已完成校閱等狀態，避免把未確認內容當成正式答案。</p>
+              </article>
+              <article>
+                <h3>看得到版本</h3>
+                <p>教材會保留更新日期與修正方向，讓考生知道自己讀的是不是近期版本。</p>
+              </article>
+              <article>
+                <h3>看得到來源</h3>
+                <p>重要觀念會盡量回到官方公告、考試簡章與可信資料，降低 AI 整理造成的誤導風險。</p>
+              </article>
+              <article>
+                <h3>看得到人工把關</h3>
+                <p>Reviewer 協助檢查考點、解析、引用與排版，讓教材從草稿逐步變成可安心使用的複習材料。</p>
+              </article>
+          </div>
+          <div class="quality-panel" aria-labelledby="quality-title">
+            <div>
+              <h3 id="quality-title">校閱主要檢查什麼</h3>
+              <p>校閱不是保證考試命中，而是讓內容更清楚、更可追溯，也讓考生知道哪些地方仍需要自行查證。</p>
+            </div>
+            <ul class="check-list">
+              <li>題目與解析正確</li>
+              <li>必要背景說明完整</li>
+              <li>重要資料有來源</li>
+              <li>文字與投影片清楚可讀</li>
+              <li>圖表可讀</li>
+              <li>版面不擠、不斷行</li>
+              <li>清楚標示是否已校閱</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="faq" aria-labelledby="faq-title">
+        <div class="section-inner">
+          <div class="disclaimer" role="note">
+            <strong>重要說明</strong>
+            <p>
+              這份教材不是 iPAS 官方教材，也不代表官方立場。部分內容使用 AI 輔助整理，並邀請人工校閱；仍建議搭配官方公告、考試簡章與可信資料來源使用。
+            </p>
+          </div>
+          <div class="faq-layout">
+            <div>
+              <p class="eyebrow">FAQ</p>
+              <h2 id="faq-title">常見問題</h2>
+            </div>
+            <div class="accordion" data-accordion>
+              <details open>
+                <summary>這是官方 iPAS 教材嗎？</summary>
+                <p>不是。這是備考輔助教材，幫你整理重點、題型與補充說明；考試範圍、報名資訊與正式公告仍以 iPAS 官方資料為準。</p>
+              </details>
+              <details>
+                <summary>一般考生需要參與校閱嗎？</summary>
+                <p>不需要。一般考生可以直接閱讀教材，並依照教材標示的校閱狀態判斷閱讀順序。</p>
+              </details>
+              <details>
+                <summary>LINE Bot 開放後可以做什麼？</summary>
+                <p>你可以說出想讀的考點、卡住的觀念或想追蹤的教材。Bot 會把你帶到線上教材，並在內容修正或新章節上線時通知你。</p>
+              </details>
+              <details>
+                <summary>現在可以加入 LINE Bot 嗎？</summary>
+                <p>還不行。LINE Bot 開放前，可以先閱讀線上教材；開放時會公布加入方式。</p>
+              </details>
+              <details>
+                <summary>閱讀教材時要注意什麼？</summary>
+                <p>教材會標示整理與校閱狀態。你可以先把它當作複習起點，優先閱讀已校閱版本；重要觀念仍建議搭配官方資料確認。</p>
+              </details>
+              <details>
+                <summary>考生會在哪裡看教材？</summary>
+                <p>教材會在線上閱讀頁面提供。現在可以先直接開啟教材；LINE Bot 開放後，也能用 LINE 取得連結與追蹤更新。</p>
+              </details>
+              <details>
+                <summary>我想協助校閱教材，要去哪裡登記？</summary>
+                <p>可以到 <a class="text-link" href="reviewer.html">Reviewer 登記頁</a> 了解校閱流程與填寫表單。首頁主要提供考生閱讀教材與追蹤更新。</p>
+              </details>
+              <details>
+                <summary>會有付費或團班服務嗎？</summary>
+                <p>若推出團班、專屬教材或進階服務，會清楚標示內容與費用；線上教材仍會保留校閱狀態與閱讀注意事項。</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="toast" data-toast role="status" aria-live="polite" hidden>
+      LINE Bot 即將開放；可先閱讀線上教材。
+    </div>
+
+    <div class="mobile-sticky-cta">
+      <a class="button button-brand" href="#materials">
+        <span aria-hidden="true">↗</span>
+        查看教材
+      </a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
